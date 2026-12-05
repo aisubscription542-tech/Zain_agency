@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>زين | تسويق رقمي متكامل</title>
+<meta name="description" content="زين للتسويق الرقمي: إعلانات ممولة على ميتا وسناب شات وتيك توك، استراتيجية تسويق، إدارة حسابات السوشيال ميديا وكتابة المحتوى للشركات والمتاجر في السعودية والخليج.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@500;600;700&display=swap">
+<style>
+:root{
+  --ink:#1A0B29;--ink2:#2B1442;--text:#2A1F36;--soft:#6B5E78;--line:#ECE4F4;--bg:#FFFFFF;--tint:#F8F3FC;
+  --o:#FDB040;--r:#FF2A22;--m:#C2255C;--p:#6A24A0;--t:#6FC8D8;--g:#86D993;
+  --grad:linear-gradient(100deg,#FDB040 0%,#FF2A22 32%,#C2255C 62%,#6A24A0 100%);
+  --sans:"Cairo","Poppins",system-ui,sans-serif;--lat:"Poppins","Cairo",system-ui,sans-serif;
+  --r1:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+main,footer{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.75;overflow-x:hidden}
+html[lang=en] body{line-height:1.6}
+html[lang=en] .ar,html[lang=ar] .en{display:none!important}
+a{color:inherit}
+img{max-width:100%;display:block;height:auto}
+:focus-visible{outline:3px solid var(--m);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:20px}
+h1,h2,h3,h4{margin:0;color:var(--ink);font-weight:800;text-wrap:balance}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{font-family:var(--lat);font-weight:700;letter-spacing:-.02em}
+p{margin:0}
+.num{font-family:var(--lat);direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--m)}
+.eyebrow::before{content:"";width:22px;height:4px;border-radius:4px;background:var(--grad)}
+.h2{font-size:clamp(30px,4.4vw,50px);line-height:1.25;margin-top:12px}
+html[lang=en] .h2{line-height:1.12}
+.lead{color:var(--soft);font-size:18px;max-width:60ch;margin-top:14px}
+.sec{padding-block:100px}
+.sec.tint{background:var(--tint)}
+.head{margin-bottom:48px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:999px;font:700 16px var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .3s,box-shadow .3s,background .3s}
+.btn.pri{background:var(--grad);color:#fff;box-shadow:0 14px 30px -12px rgba(194,37,92,.6)}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 20px 36px -12px rgba(194,37,92,.7)}
+.btn.sec2{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn.sec2:hover{border-color:var(--p);transform:translateY(-2px)}
+.btn.dark{background:#fff;color:var(--ink)}
+.btn svg{width:18px;height:18px;flex:none}
+html[dir=rtl] .btn .arw{transform:scaleX(-1)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo svg{height:36px;width:auto}
+nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav.main a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;color:var(--soft);transition:color .2s,background .2s}
+nav.main a:hover{color:var(--ink);background:var(--tint)}
+nav.main a[aria-current=page]{color:var(--ink);background:var(--tint)}
+.hr{display:flex;align-items:center;gap:10px}
+.lang{min-height:44px;min-width:44px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:700 14px var(--sans);cursor:pointer;color:var(--ink)}
+.lang:hover{border-color:var(--p)}
+.hr .btn{min-height:44px;padding:8px 18px;font-size:15px}
+.burger{display:none;min-height:44px;min-width:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer}
+.burger svg{width:22px;height:22px}
+@media(max-width:960px){
+  nav.main{position:fixed;inset:74px 0 auto;background:#fff;border-bottom:1px solid var(--line);padding:14px 20px 22px;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column}
+  nav.main a{font-size:18px;padding:12px 14px}
+  .burger{display:grid;place-items:center}
+  .hr .btn{display:none}
+}
+
+/* views */
+.view{display:none}
+.view.on{display:block;animation:fade .5s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.view.on{animation:none}*{scroll-behavior:auto!important}}
+
+/* hero */
+.hero{position:relative;padding-block:70px 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(253,176,64,.22),transparent 65%);top:-200px;inset-inline-end:-120px;pointer-events:none}
+.hero::after{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(106,36,160,.16),transparent 65%);bottom:-260px;inset-inline-start:-160px;pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hero .wrap>*{min-width:0}
+.hero h1{font-size:clamp(40px,6.4vw,76px);line-height:1.2;margin-top:18px}
+html[lang=en] .hero h1{line-height:1.04}
+.hero .lead{font-size:19px;margin-top:22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.plats{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.plats span{font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;background:var(--tint);color:var(--ink2)}
+.stage{position:relative;height:540px}
+.ph{position:absolute;width:46%;border-radius:26px;padding:8px;background:#fff;box-shadow:0 40px 70px -30px rgba(42,20,66,.45),0 0 0 1px var(--line)}
+.ph img{border-radius:19px}
+.ph.a{top:30px;inset-inline-start:2%;rotate:-6deg;z-index:2}
+.ph.b{top:0;inset-inline-end:4%;rotate:5deg;z-index:1}
+.ph.c{bottom:0;inset-inline-start:30%;rotate:-1deg;z-index:3;width:40%}
+.chipst{position:absolute;z-index:4;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 22px 40px -18px rgba(42,20,66,.4);display:flex;align-items:center;gap:12px}
+.chipst b{font-family:var(--lat);font-size:22px;color:var(--ink);line-height:1;direction:ltr;unicode-bidi:isolate}
+.chipst small{display:block;font-size:12px;color:var(--soft);line-height:1.4;margin-top:4px}
+.chipst i{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--grad);flex:none}
+.chipst i svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.chipst.s1{top:210px;inset-inline-end:-2%}
+.chipst.s2{bottom:70px;inset-inline-start:-4%}
+@media(prefers-reduced-motion:no-preference){
+  .ph,.chipst{animation:bob 7s ease-in-out infinite}
+  .ph.b{animation-delay:-2s}.ph.c{animation-delay:-4s}.chipst.s1{animation-delay:-1s}.chipst.s2{animation-delay:-3s}
+  @keyframes bob{50%{translate:0 -10px}}
+}
+@media(max-width:960px){.hero .wrap{grid-template-columns:1fr}.stage{height:440px;max-width:520px;margin-inline:auto;width:100%}}
+@media(max-width:520px){.stage{height:360px}.chipst{padding:9px 12px}.chipst b{font-size:18px}.chipst i{display:none}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-40px;position:relative;z-index:2}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r1);padding:24px;box-shadow:0 20px 40px -30px rgba(42,20,66,.35);min-width:0}
+.stat b{display:block;font-family:var(--lat);font-weight:700;font-size:clamp(30px,3.4vw,42px);line-height:1.1;direction:ltr;unicode-bidi:isolate;text-align:start}
+html[dir=rtl] .stat b{text-align:right}
+.stat span{display:block;color:var(--soft);font-size:15px;margin-top:8px;line-height:1.5}
+@media(max-width:860px){.stats{grid-template-columns:1fr 1fr}}
+
+/* marquee */
+.marq{overflow:hidden;padding-block:34px;direction:ltr;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marq .tr{display:flex;gap:46px;width:max-content;font-weight:700;font-size:20px;color:#9C8EAB;white-space:nowrap}
+.marq .tr span{display:flex;align-items:center;gap:46px}
+.marq .tr span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--grad)}
+@media(prefers-reduced-motion:no-preference){.marq .tr{animation:mq 55s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}}
+.mqlabel{text-align:center;color:var(--soft);font-size:14px;margin-top:44px}
+
+/* intro split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split>*{min-width:0}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:32px}}
+.checks{display:grid;gap:14px;margin-top:26px;padding:0;list-style:none}
+.checks li{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+.checks li::before{content:"";width:26px;height:26px;border-radius:50%;margin-top:3px;background:var(--grad) center/cover;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12'/%3E%3C/svg%3E")}
+.checks b{color:var(--ink)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mosaic img{border-radius:18px;box-shadow:0 24px 40px -26px rgba(42,20,66,.5)}
+.mosaic img:nth-child(2){margin-top:48px}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sv{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r1);padding:30px 28px;min-width:0;transition:transform .35s,box-shadow .35s,border-color .35s;overflow:hidden}
+.sv::after{content:"";position:absolute;inset:auto 0 0;height:4px;background:var(--grad);transform:scaleX(0);transform-origin:right;transition:transform .45s}
+.sv:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(42,20,66,.45);border-color:transparent}
+.sv:hover::after{transform:scaleX(1)}
+.ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--tint)}
+.ic svg{width:28px;height:28px;fill:none;stroke:url(#icg);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sv h3{font-size:22px;margin-top:20px}
+.sv p{color:var(--soft);font-size:16px;margin-top:10px}
+.sv .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.sv .tags span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--ink2)}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:700;color:var(--m);text-decoration:none;min-height:44px}
+@media(max-width:960px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.svc{grid-template-columns:1fr}}
+
+/* work */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.filters button{min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:700 15px var(--sans);color:var(--soft);cursor:pointer;transition:all .25s}
+.filters button:hover{border-color:var(--p);color:var(--ink)}
+.filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.wk{display:flex;flex-direction:column;text-align:start;background:#fff;border:1px solid var(--line);border-radius:var(--r1);overflow:hidden;cursor:pointer;padding:0;font:inherit;color:inherit;transition:transform .35s,box-shadow .35s;min-width:0}
+.wk:hover{transform:translateY(-6px);box-shadow:0 34px 60px -34px rgba(42,20,66,.55)}
+.wk .vis{aspect-ratio:4/3;overflow:hidden;background:var(--tint);position:relative}
+.wk .vis img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s}
+.wk:hover .vis img{transform:scale(1.05)}
+.wk .vis.plate{display:grid;place-items:center;padding:18px;background:linear-gradient(150deg,var(--ink2),var(--ink))}
+.wk .vis.plate img{height:auto;object-fit:contain;border-radius:10px;background:#fff;padding:6px}
+.wk .kpi{position:absolute;bottom:14px;inset-inline-start:14px;background:#fff;border-radius:14px;padding:8px 12px;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
+.wk .kpi b{font-family:var(--lat);font-size:20px;line-height:1;color:var(--ink);display:block;direction:ltr;unicode-bidi:isolate;text-align:start}
+html[dir=rtl] .wk .kpi b{text-align:right}
+.wk .kpi small{font-size:12px;color:var(--soft)}
+.wk .bd{padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.wk .cat{font-size:13px;font-weight:700;color:var(--m)}
+.wk .ttl{display:block;font-size:21px;line-height:1.4;font-weight:800;color:var(--ink)}
+.wk .sm{display:block;color:var(--soft);font-size:15px}
+.wk .open{margin-top:auto;padding-top:10px;font-weight:700;font-size:15px;color:var(--ink);display:inline-flex;gap:8px;align-items:center}
+.wk.off{display:none}
+.wk .detail{display:none}
+@media(max-width:960px){.works{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.works{grid-template-columns:1fr}}
+
+/* creative strip */
+.cstrip{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:56px}
+.cstrip figure{margin:0;min-width:0}
+.cstrip img{border-radius:16px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 20px 34px -24px rgba(42,20,66,.5)}
+.cstrip figcaption{font-size:13px;color:var(--soft);margin-top:8px;font-weight:600}
+@media(max-width:900px){.cstrip{grid-template-columns:repeat(3,1fr)}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.wy{border-radius:var(--r1);padding:28px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);min-width:0}
+.wy b{font-family:var(--lat);font-size:40px;line-height:1;display:block}
+.wy h3{color:#fff;font-size:20px;margin-top:16px}
+.wy p{color:#CDBFE0;font-size:15px;margin-top:8px}
+@media(max-width:960px){.why{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.why{grid-template-columns:1fr}}
+.darksec{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.darksec::before{content:"";position:absolute;inset:auto -10% -60% auto;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(194,37,92,.35),transparent 65%)}
+.darksec .h2{color:#fff}.darksec .lead{color:#CDBFE0}.darksec .eyebrow{color:var(--o)}
+.darksec .wrap{position:relative}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;padding:0 0 0 18px;position:relative;min-width:0}
+html[dir=rtl] .steps li{padding:0 0 0 18px}
+.steps li::before{content:counter(s,decimal-leading-zero);display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#fff;border:2px solid var(--line);font:700 18px var(--lat);color:var(--p);position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;top:29px;inset-inline-start:58px;inset-inline-end:0;height:2px;background:linear-gradient(90deg,var(--line),var(--line))}
+.steps li:last-child::after{display:none}
+.steps b{display:block;margin-top:18px;font-size:19px;color:var(--ink)}
+.steps span{display:block;color:var(--soft);font-size:15px;margin-top:6px;padding-inline-end:16px}
+@media(max-width:960px){.steps{grid-template-columns:1fr;gap:26px}.steps li{display:grid;grid-template-columns:58px 1fr;gap:4px 18px;padding:0}.steps li::before{grid-row:span 2}.steps li::after{display:none}.steps b{margin-top:4px}}
+
+/* final cta */
+.final{border-radius:32px;padding:clamp(36px,6vw,72px);background:var(--grad);color:#fff;display:grid;grid-template-columns:1.4fr auto;gap:28px;align-items:center;position:relative;overflow:hidden}
+.final::after{content:"";position:absolute;inset:-40% -10% auto auto;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,255,255,.1)}
+.final h2{color:#fff;font-size:clamp(28px,4vw,46px);line-height:1.3}
+.final p{margin-top:12px;opacity:.92;font-size:18px}
+.final .btn{position:relative;z-index:1}
+@media(max-width:760px){.final{grid-template-columns:1fr}}
+
+/* inner page hero */
+.phero{padding-block:80px 60px;background:linear-gradient(180deg,var(--tint),#fff)}
+.phero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.25;margin-top:14px}
+html[lang=en] .phero h1{line-height:1.08}
+
+/* about */
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vm div{border-radius:var(--r1);padding:32px;background:var(--tint);min-width:0}
+.vm h3{font-size:24px}
+.vm p{margin-top:10px;color:var(--soft)}
+@media(max-width:760px){.vm{grid-template-columns:1fr}}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.values div{border-top:3px solid;border-image:var(--grad) 1;padding-top:18px;min-width:0}
+.values h3{font-size:20px}
+.values p{color:var(--soft);font-size:15px;margin-top:6px}
+@media(max-width:860px){.values{grid-template-columns:1fr 1fr}}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.mem{border:1px solid var(--line);border-radius:var(--r1);padding:30px;min-width:0;display:grid;gap:12px;align-content:start}
+.mem .av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#fff;font:700 22px var(--lat)}
+.mem h3{font-size:24px}
+.mem .role{color:var(--m);font-weight:700;font-size:15px}
+.mem p{color:var(--soft);font-size:15px}
+.mem ul{margin:0;padding-inline-start:20px;color:var(--soft);font-size:15px;display:grid;gap:4px}
+@media(max-width:760px){.team{grid-template-columns:1fr}}
+
+/* services page */
+.sdet{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;padding-block:56px;border-top:1px solid var(--line)}
+.sdet:first-child{border-top:0;padding-top:0}
+.sdet>*{min-width:0}
+.sdet .no{font:700 15px var(--lat);color:var(--m)}
+.sdet h2{font-size:clamp(26px,3.2vw,36px);margin-top:10px;line-height:1.35}
+.sdet .intro{color:var(--soft);margin-top:12px}
+.sdet .grid3{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sdet .grid3 div{background:var(--tint);border-radius:18px;padding:22px;min-width:0}
+.sdet .grid3 div.full{grid-column:1/-1}
+.sdet .grid3 h4{font-size:16px;color:var(--p)}
+.sdet .grid3 p,.sdet .grid3 li{font-size:15px;color:var(--text);margin-top:6px}
+.sdet .grid3 ol{margin:6px 0 0;padding-inline-start:20px}
+.sdet .proof{font-size:14px;color:var(--soft);margin-top:18px;border-inline-start:3px solid var(--o);padding-inline-start:12px}
+@media(max-width:900px){.sdet{grid-template-columns:1fr;gap:24px}}
+@media(max-width:560px){.sdet .grid3{grid-template-columns:1fr}}
+
+/* modal */
+dialog{border:0;padding:0;border-radius:28px;width:min(980px,calc(100% - 24px));max-height:calc(100dvh - 32px);box-shadow:0 50px 100px -30px rgba(0,0,0,.6);color:var(--text)}
+dialog::backdrop{background:rgba(26,11,41,.7);backdrop-filter:blur(4px)}
+.mdl{padding:clamp(22px,4vw,44px);position:relative}
+.x{position:sticky;top:0;float:inline-end;width:46px;height:46px;border-radius:50%;border:0;background:var(--tint);cursor:pointer;z-index:2;display:grid;place-items:center}
+.x svg{width:20px;height:20px}
+.mdl .cat{font-weight:700;color:var(--m);font-size:14px}
+.mdl h2{font-size:clamp(26px,3.4vw,38px);line-height:1.35;margin-top:8px;max-width:26ch}
+.cs-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.cs-meta div{background:var(--tint);border-radius:16px;padding:14px 16px;min-width:0}
+.cs-meta small{display:block;color:var(--soft);font-size:13px}
+.cs-meta span{font-weight:700;color:var(--ink);font-size:15px}
+.cs-sec{margin-top:28px}
+.cs-sec h4{font-size:18px;display:flex;align-items:center;gap:10px}
+.cs-sec h4::before{content:"";width:16px;height:4px;border-radius:4px;background:var(--grad)}
+.cs-sec p{margin-top:8px;color:var(--text)}
+.cs-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:12px}
+.cs-kpis div{border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0}
+.cs-kpis b{display:block;font:700 28px var(--lat);direction:ltr;unicode-bidi:isolate;text-align:start;line-height:1.1}
+html[dir=rtl] .cs-kpis b{text-align:right}
+.cs-kpis span{font-size:14px;color:var(--soft)}
+.cs-imgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px}
+.cs-imgs img{border-radius:14px;border:1px solid var(--line);width:100%}
+.cs-imgs .wide{grid-column:1/-1}
+.cs-note{font-size:13px;color:var(--soft);margin-top:22px;font-style:italic}
+.cs-cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:620px){.cs-meta{grid-template-columns:1fr}}
+
+/* contact */
+.ct{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
+.ct>*{min-width:0}
+@media(max-width:900px){.ct{grid-template-columns:1fr}}
+.cinfo{display:grid;gap:14px;margin-top:28px}
+.cinfo a,.cinfo div{display:flex;gap:14px;align-items:center;padding:18px;border-radius:18px;background:var(--tint);text-decoration:none;min-height:44px}
+.cinfo i{width:46px;height:46px;border-radius:14px;background:var(--grad);display:grid;place-items:center;flex:none}
+.cinfo i svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cinfo small{display:block;color:var(--soft);font-size:13px}
+.cinfo b{color:var(--ink);font-size:16px}
+form.f{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(22px,4vw,40px);box-shadow:0 40px 70px -50px rgba(42,20,66,.5);display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fld{display:grid;gap:6px;min-width:0}
+.fld.full{grid-column:1/-1}
+.fld label{font-weight:700;font-size:15px;color:var(--ink)}
+.fld label em{color:var(--r);font-style:normal}
+.fld input,.fld select,.fld textarea{width:100%;font:500 16px var(--sans);color:var(--text);padding:13px 16px;border-radius:14px;border:1.5px solid var(--line);background:#FDFBFF;min-height:52px;transition:border-color .2s,box-shadow .2s}
+.fld textarea{min-height:130px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--p);box-shadow:0 0 0 4px rgba(106,36,160,.12)}
+.fld .err{font-size:13px;color:#C0182B;min-height:0}
+.fld.bad input,.fld.bad select,.fld.bad textarea{border-color:#C0182B}
+.f .btn{grid-column:1/-1}
+.f .fine{grid-column:1/-1;font-size:13px;color:var(--soft);text-align:center}
+.ok{grid-column:1/-1;background:#EAF8EE;color:#1D6B36;border-radius:14px;padding:14px 16px;font-weight:600}
+@media(max-width:600px){form.f{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:var(--ink);color:#CDBFE0;padding-block:64px 30px;margin-top:0}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+footer .wrap>*{min-width:0}
+footer h4{color:#fff;font-size:16px;margin-bottom:12px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+footer a{text-decoration:none;color:#CDBFE0;display:inline-block;padding-block:6px}
+footer a:hover{color:#fff}
+footer .flogo{background:#fff;border-radius:16px;padding:10px 16px;display:inline-block}
+footer .flogo svg{height:34px;width:auto;display:block}
+footer p{font-size:15px;margin-top:14px;max-width:38ch}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-top:22px;font-size:13px;grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+
+.wa{position:fixed;bottom:20px;inset-inline-end:20px;z-index:50;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 16px 30px -10px rgba(0,0,0,.4);transition:transform .3s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:32px;height:32px;fill:#fff}
+
+.reveal{opacity:1}
+@media(prefers-reduced-motion:no-preference){.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.js .reveal.in{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs><linearGradient id="zg0" gradientUnits="userSpaceOnUse" x1="13.996485710144043" y1="0" x2="176.0" y2="0"><stop offset="0.0000" stop-color="rgb(253,176,64)"/><stop offset="0.0000" stop-color="rgb(253,176,64)"/><stop offset="1.0000" stop-color="rgb(255,68,40)"/></linearGradient><linearGradient id="zg1" gradientUnits="userSpaceOnUse" x1="200.0" y1="0" x2="392.0" y2="0"><stop offset="0.0000" stop-color="rgb(255,52,36)"/><stop offset="0.0812" stop-color="rgb(255,42,34)"/><stop offset="1.0000" stop-color="rgb(209,38,78)"/></linearGradient><linearGradient id="zg2" gradientUnits="userSpaceOnUse" x1="414.0" y1="0" x2="466.0" y2="0"><stop offset="0.0000" stop-color="rgb(204,38,83)"/><stop offset="0.7077" stop-color="rgb(194,37,92)"/><stop offset="1.0000" stop-color="rgb(188,37,96)"/></linearGradient><linearGradient id="zg3" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6FA8D0"/><stop offset="1" stop-color="#86D993"/></linearGradient><linearGradient id="zg4" gradientUnits="userSpaceOnUse" x1="494.0" y1="0" x2="686.0" y2="0"><stop offset="0.0000" stop-color="rgb(178,37,104)"/><stop offset="1.0000" stop-color="rgb(106,36,160)"/></linearGradient>
+<linearGradient id="icg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDB040"/><stop offset=".45" stop-color="#FF2A22"/><stop offset="1" stop-color="#6A24A0"/></linearGradient></defs>
+<symbol id="zlogo" viewBox="0 0 700 320"><path id="z" d="M40.000 100.000C40.000 100.000 150.000 100.000 150.000 100.000C153.448 100.000 156.764 100.660 159.950 101.979C163.135 103.299 165.947 105.177 168.385 107.615C170.823 110.053 172.701 112.865 174.021 116.050C175.340 119.236 176.000 122.552 176.000 126.000C176.000 131.995 174.148 137.349 170.444 142.063C170.444 142.063 93.494 240.000 93.494 240.000C93.494 240.000 150.000 240.000 150.000 240.000C153.448 240.000 156.764 240.660 159.950 241.979C163.135 243.299 165.947 245.177 168.385 247.615C170.823 250.053 172.701 252.865 174.021 256.050C175.340 259.236 176.000 262.552 176.000 266.000C176.000 269.448 175.340 272.764 174.021 275.950C172.701 279.135 170.823 281.947 168.385 284.385C165.947 286.823 163.135 288.701 159.950 290.021C156.764 291.340 153.448 292.000 150.000 292.000C150.000 292.000 40.000 292.000 40.000 292.000C34.005 292.000 28.651 290.148 23.937 286.444C21.226 284.314 19.025 281.746 17.336 278.741C15.646 275.735 14.596 272.521 14.185 269.098C13.774 265.674 14.034 262.303 14.965 258.983C15.895 255.663 17.426 252.648 19.556 249.937C19.556 249.937 96.506 152.000 96.506 152.000C96.506 152.000 40.000 152.000 40.000 152.000C36.552 152.000 33.236 151.340 30.050 150.021C26.865 148.701 24.053 146.823 21.615 144.385C19.177 141.947 17.299 139.135 15.979 135.950C14.660 132.764 14.000 129.448 14.000 126.000C14.000 122.552 14.660 119.236 15.979 116.050C17.299 112.865 19.177 110.053 21.615 107.615C24.053 105.177 26.865 103.299 30.050 101.979C33.236 100.660 36.552 100.000 40.000 100.000Z" fill="url(#zg0)"/><path id="a" d="M392.000 126.000C392.000 126.000 392.000 266.000 392.000 266.000C392.000 269.448 391.340 272.764 390.021 275.950C388.701 279.135 386.823 281.947 384.385 284.385C381.947 286.823 379.135 288.701 375.950 290.021C372.764 291.340 369.448 292.000 366.000 292.000C362.552 292.000 359.236 291.340 356.050 290.021C352.865 288.701 350.053 286.823 347.615 284.385C346.084 282.853 344.773 281.175 343.683 279.349C340.374 281.239 336.938 282.938 333.376 284.445C321.468 289.482 309.009 292.000 296.000 292.000C282.991 292.000 270.532 289.482 258.624 284.445C247.136 279.586 236.967 272.732 228.118 263.882C219.268 255.033 212.414 244.864 207.555 233.375C202.518 221.468 200.000 209.009 200.000 196.000C200.000 182.991 202.518 170.532 207.555 158.624C212.414 147.136 219.268 136.967 228.118 128.118C236.967 119.268 247.136 112.414 258.624 107.555C270.532 102.518 282.991 100.000 296.000 100.000C309.009 100.000 321.468 102.518 333.376 107.555C336.938 109.062 340.374 110.761 343.683 112.651C344.773 110.825 346.084 109.146 347.615 107.615C350.053 105.177 352.865 103.299 356.050 101.979C359.236 100.660 362.552 100.000 366.000 100.000C369.448 100.000 372.764 100.660 375.950 101.979C379.135 103.299 381.947 105.177 384.385 107.615C386.823 110.053 388.701 112.865 390.021 116.050C391.340 119.236 392.000 122.552 392.000 126.000ZM340.000 196.000C340.000 183.850 335.704 173.479 327.113 164.887C318.521 156.296 308.150 152.000 296.000 152.000C283.850 152.000 273.479 156.296 264.887 164.887C256.296 173.479 252.000 183.850 252.000 196.000C252.000 208.150 256.296 218.521 264.887 227.113C273.479 235.704 283.850 240.000 296.000 240.000C308.150 240.000 318.521 235.704 327.113 227.113C335.704 218.521 340.000 208.150 340.000 196.000Z" fill="url(#zg1)"/><path id="i" d="M466.000 126.000C466.000 126.000 466.000 266.000 466.000 266.000C466.000 269.448 465.340 272.764 464.021 275.950C462.701 279.135 460.823 281.947 458.385 284.385C455.947 286.823 453.135 288.701 449.950 290.021C446.764 291.340 443.448 292.000 440.000 292.000C436.552 292.000 433.236 291.340 430.050 290.021C426.865 288.701 424.053 286.823 421.615 284.385C419.177 281.947 417.298 279.135 415.979 275.950C414.660 272.764 414.000 269.448 414.000 266.000C414.000 266.000 414.000 126.000 414.000 126.000C414.000 122.552 414.660 119.236 415.979 116.050C417.298 112.865 419.177 110.053 421.615 107.615C424.053 105.177 426.865 103.299 430.050 101.979C433.236 100.660 436.552 100.000 440.000 100.000C443.448 100.000 446.764 100.660 449.950 101.979C453.135 103.299 455.947 105.177 458.385 107.615C460.823 110.053 462.701 112.865 464.021 116.050C465.340 119.236 466.000 122.552 466.000 126.000Z" fill="url(#zg2)"/><path id="i-dot" d="M472.000 50.000C472.000 67.673 457.673 82.000 440.000 82.000C422.327 82.000 408.000 67.673 408.000 50.000C408.000 32.327 422.327 18.000 440.000 18.000C457.673 18.000 472.000 32.327 472.000 50.000Z" fill="url(#zg3)"/><path id="n" d="M494.000 266.000C494.000 266.000 494.000 126.000 494.000 126.000C494.000 122.552 494.660 119.236 495.979 116.050C497.298 112.865 499.177 110.053 501.615 107.615C504.053 105.177 506.865 103.299 510.050 101.979C513.236 100.660 516.552 100.000 520.000 100.000C523.448 100.000 526.764 100.660 529.950 101.979C533.135 103.299 535.947 105.177 538.385 107.615C539.916 109.147 541.227 110.825 542.317 112.651C545.626 110.761 549.062 109.062 552.625 107.555C564.532 102.518 576.991 100.000 590.000 100.000C603.009 100.000 615.468 102.518 627.375 107.555C638.864 112.414 649.033 119.268 657.882 128.118C666.732 136.967 673.586 147.136 678.445 158.624C683.482 170.532 686.000 182.991 686.000 196.000C686.000 196.000 686.000 266.000 686.000 266.000C686.000 269.448 685.340 272.764 684.021 275.950C682.701 279.135 680.823 281.947 678.385 284.385C675.947 286.823 673.135 288.701 669.950 290.021C666.764 291.340 663.448 292.000 660.000 292.000C656.552 292.000 653.236 291.340 650.050 290.021C646.865 288.701 644.053 286.823 641.615 284.385C639.177 281.947 637.298 279.135 635.979 275.950C634.660 272.764 634.000 269.448 634.000 266.000C634.000 266.000 634.000 196.000 634.000 196.000C634.000 183.850 629.704 173.479 621.113 164.887C612.521 156.296 602.150 152.000 590.000 152.000C577.850 152.000 567.479 156.296 558.887 164.887C550.296 173.479 546.000 183.850 546.000 196.000C546.000 196.000 546.000 266.000 546.000 266.000C546.000 269.448 545.340 272.764 544.021 275.950C542.701 279.135 540.823 281.947 538.385 284.385C535.947 286.823 533.135 288.701 529.950 290.021C526.764 291.340 523.448 292.000 520.000 292.000C516.552 292.000 513.236 291.340 510.050 290.021C506.865 288.701 504.053 286.823 501.615 284.385C499.177 281.947 497.299 279.135 495.979 275.950C494.660 272.764 494.000 269.448 494.000 266.000Z" fill="url(#zg4)"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="wa" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.2-.3-.3-.6-.4z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#/" aria-label="Zain"><svg role="img" aria-label="zain"><use href="#zlogo"/></svg></a>
+    <nav class="main" id="nav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="#/" data-r="home"><span class="ar">الرئيسية</span><span class="en">Home</span></a></li>
+        <li><a href="#/about" data-r="about"><span class="ar">من نحن</span><span class="en">About</span></a></li>
+        <li><a href="#/services" data-r="services"><span class="ar">خدماتنا</span><span class="en">Services</span></a></li>
+        <li><a href="#/work" data-r="work"><span class="ar">أعمالنا</span><span class="en">Our work</span></a></li>
+        <li><a href="#/contact" data-r="contact"><span class="ar">تواصل معنا</span><span class="en">Contact</span></a></li>
+      </ul>
+    </nav>
+    <div class="hr">
+      <button class="lang" id="lang" type="button"><span class="ar" lang="en">EN</span><span class="en" lang="ar">عربي</span></button>
+      <a class="btn pri" href="#/contact"><span class="ar">ابدأ مشروعك</span><span class="en">Start a project</span></a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===================== HOME ===================== -->
+<div class="view" id="v-home" data-view="home">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow"><span class="ar">وكالة تسويق رقمي · السعودية والخليج</span><span class="en">Digital marketing agency · Saudi Arabia &amp; GCC</span></p>
+        <h1><span class="ar">تسويق رقمي <span class="gt">يُقاس بالنتائج</span>، مش بعدد المنشورات</span><span class="en">Digital marketing <span class="gt">measured in results</span>, not in posts</span></h1>
+        <p class="lead"><span class="ar">في زين نجمع بين شراء الإعلانات بالأداء واستراتيجية المحتوى في فريق واحد: نخطط، نكتب، نطلق الحملة، ونقرأ الأرقام كل أسبوع حتى يتحول الإنفاق إلى محادثات وعملاء.</span><span class="en">Zain brings performance media buying and content strategy into one team. We plan, write, launch and read the numbers every week, so spend turns into conversations and customers.</span></p>
+        <div class="cta">
+          <a class="btn pri" href="#/contact"><span class="ar">ابدأ رحلتك مع زين</span><span class="en">Start with Zain</span><svg class="arw"><use href="#arrow"/></svg></a>
+          <a class="btn sec2" href="#/work"><span class="ar">شاهد أعمالنا</span><span class="en">See our work</span></a>
+        </div>
+        <div class="plats"><span>Meta</span><span>Snapchat</span><span>TikTok</span><span>Instagram</span><span>Facebook</span></div>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="ph a"><img src="img/maw-1.webp" alt="" width="900" height="1200"></div>
+        <div class="ph b"><img src="img/deraya-1.webp" alt="" width="900" height="1200"></div>
+        <div class="ph c"><img src="img/dearday-1.webp" alt="" width="800" height="1000"></div>
+        <div class="chipst s1"><i><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></i><div><b>SAR 2.14</b><small class="ar">تكلفة المحادثة الواحدة</small><small class="en">per messaging conversation</small></div></div>
+        <div class="chipst s2"><i><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></i><div><b>2.29M</b><small class="ar">مشاهدة في أول 3 شهور</small><small class="en">views in the first 3 months</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat reveal"><b class="gt">+8</b><span class="ar">سنوات خبرة في شراء الإعلانات للسوق السعودي</span><span class="en">years of media buying for the Saudi market</span></div>
+      <div class="stat reveal"><b class="gt">76</b><span class="ar">براند اشتغل عليها فريقنا في الخطط والمحتوى</span><span class="en">brands our team has planned content for</span></div>
+      <div class="stat reveal"><b class="gt">3.7M</b><span class="ar">مشاهدة على تيك توك في 7 أيام لحملة صحية</span><span class="en">TikTok views in 7 days for a healthcare campaign</span></div>
+      <div class="stat reveal"><b class="gt">1,919</b><span class="ar">محادثة من مجموعة إعلانية واحدة على ميتا</span><span class="en">conversations from one Meta ad set</span></div>
+    </div>
+  </div>
+
+  <p class="mqlabel"><span class="ar">براندات اشتغل عليها أعضاء فريق زين</span><span class="en">Brands Zain's team members have worked on</span></p>
+  <div class="marq" aria-hidden="true"><div class="tr">
+    <span>Mawaeidk · مواعيدك</span><span>Deraya · دِراية</span><span>ReValue</span><span>Easy List</span><span>Khashab Al Oud · خشب العود</span><span>DearDay</span><span>Mimi Mini</span><span>Primavera</span><span>Sakba · سكبة</span><span>Tuhfa · تحفة</span><span>Lady's Kiswa · كسوة</span><span>Ard Al Nakhat · أرض النكهات</span><span>Salama Health</span><span>Saree3 · سارع</span>
+    <span>Mawaeidk · مواعيدك</span><span>Deraya · دِراية</span><span>ReValue</span><span>Easy List</span><span>Khashab Al Oud · خشب العود</span><span>DearDay</span><span>Mimi Mini</span><span>Primavera</span><span>Sakba · سكبة</span><span>Tuhfa · تحفة</span><span>Lady's Kiswa · كسوة</span><span>Ard Al Nakhat · أرض النكهات</span><span>Salama Health</span><span>Saree3 · سارع</span>
+  </div></div>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="eyebrow"><span class="ar">عن زين</span><span class="en">About Zain</span></p>
+        <h2 class="h2"><span class="ar">الإعلان والمحتوى في يد فريق واحد</span><span class="en">Ads and content, in one team's hands</span></h2>
+        <p class="lead"><span class="ar">بدأت زين في 2020 كوكالة إعلانات ممولة تدير حملات عملائها على ميتا وسناب شات وتيك توك. اليوم نقدم التسويق الرقمي بشكل متكامل: من بحث السوق وخطة المحتوى إلى الحملة الإعلانية والتقرير الأسبوعي.</span><span class="en">Zain started in 2020 as a paid media agency running client campaigns on Meta, Snapchat and TikTok. Today we offer digital marketing end to end: from market research and the content plan to the ad campaign and the weekly report.</span></p>
+        <ul class="checks">
+          <li><span><b class="ar">نبدأ بالهدف، مش بالتصميم.</b><b class="en">We start with the goal, not the design.</b> <span class="ar">كل بوست وكل مجموعة إعلانية لها نتيجة واحدة نقيسها.</span><span class="en">Every post and every ad set has one result we measure.</span></span></li>
+          <li><span><b class="ar">نكتب بلهجة عميلك.</b><b class="en">We write in your customer's voice.</b> <span class="ar">سعودي وخليجي ومصري وإنجليزي، حسب جمهورك.</span><span class="en">Saudi, Gulf, Egyptian Arabic or English, depending on your audience.</span></span></li>
+          <li><span><b class="ar">نوريك الأرقام كما هي.</b><b class="en">We show the numbers as they are.</b> <span class="ar">تقارير من مدير الإعلانات والمنصات، بدون تجميل.</span><span class="en">Reports straight from Ads Manager and the platforms, unpolished.</span></span></li>
+        </ul>
+        <div class="cta"><a class="btn sec2" href="#/about"><span class="ar">تعرف على زين</span><span class="en">More about Zain</span><svg class="arw"><use href="#arrow"/></svg></a></div>
+      </div>
+      <div class="mosaic reveal" aria-hidden="true">
+        <img src="img/revalue-1.webp" alt="" width="900" height="1125" loading="lazy">
+        <img src="img/mimi-1.webp" alt="" width="800" height="1000" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec tint">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow"><span class="ar">خدماتنا</span><span class="en">Services</span></p>
+        <h2 class="h2"><span class="ar">كل ما يحتاجه حضورك الرقمي</span><span class="en">What your digital presence needs</span></h2>
+      </div>
+      <div class="svc" id="svc-home"></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="head reveal" style="display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap">
+        <div><p class="eyebrow"><span class="ar">أعمال مختارة</span><span class="en">Selected work</span></p>
+        <h2 class="h2"><span class="ar">نتائج من حسابات حقيقية</span><span class="en">Results from real accounts</span></h2></div>
+        <a class="btn sec2" href="#/work"><span class="ar">كل الأعمال</span><span class="en">All work</span><svg class="arw"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="works" id="works-home"></div>
+    </div>
+  </section>
+
+  <section class="sec darksec">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow"><span class="ar">لماذا زين</span><span class="en">Why Zain</span></p>
+        <h2 class="h2"><span class="ar">ما الذي تحصل عليه معنا</span><span class="en">What you get with us</span></h2>
+      </div>
+      <div class="why">
+        <div class="wy reveal"><b class="gt">01</b><h3><span class="ar">تكلفة نتيجة واضحة</span><span class="en">A clear cost per result</span></h3><p><span class="ar">نحدد نتيجة واحدة لكل مجموعة إعلانية ونحرك الميزانية نحو الأقل تكلفة.</span><span class="en">One result per ad set, and budget moves toward the lowest cost.</span></p></div>
+        <div class="wy reveal"><b class="gt">02</b><h3><span class="ar">محتوى بخطة</span><span class="en">Content with a plan</span></h3><p><span class="ar">كل بوست له هدف وبريف تصميم وجملة وكابشن قبل ما يتنفذ.</span><span class="en">Every post has a goal, a design brief, a headline and a caption before it's made.</span></p></div>
+        <div class="wy reveal"><b class="gt">03</b><h3><span class="ar">فهم للسوق السعودي</span><span class="en">Saudi market know-how</span></h3><p><span class="ar">حملات وتقارير بالريال، ومحتوى بلهجة جمهورك، وخبرة في سناب وتيك توك.</span><span class="en">Campaigns reported in SAR, content in your audience's dialect, deep Snapchat and TikTok experience.</span></p></div>
+        <div class="wy reveal"><b class="gt">04</b><h3><span class="ar">تقرير كل أسبوع</span><span class="en">A report every week</span></h3><p><span class="ar">نقرأ الأرقام ونعدل الشكل والتوقيت والرسالة في الشهر اللي بعده.</span><span class="en">We read the numbers and adjust format, timing and message the next month.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow"><span class="ar">طريقة العمل</span><span class="en">Our process</span></p>
+        <h2 class="h2"><span class="ar">من أول رسالة إلى النتيجة</span><span class="en">From first message to results</span></h2>
+      </div>
+      <ol class="steps reveal">
+        <li><b><span class="ar">نفهم نشاطك</span><span class="en">Discovery</span></b><span><span class="ar">بريف عن منتجاتك وأهدافك وجمهورك.</span><span class="en">A brief on your products, goals and audience.</span></span></li>
+        <li><b><span class="ar">ندرس السوق</span><span class="en">Market study</span></b><span><span class="ar">تحليل المنافسين وتحديد الفجوة.</span><span class="en">Competitor analysis and finding the gap.</span></span></li>
+        <li><b><span class="ar">نبني الخطة</span><span class="en">Strategy</span></b><span><span class="ar">التموضع والمحاور وتوزيع الميزانية.</span><span class="en">Positioning, pillars and budget split.</span></span></li>
+        <li><b><span class="ar">ننفذ ونطلق</span><span class="en">Launch</span></b><span><span class="ar">محتوى وتصاميم وحملات على المنصات.</span><span class="en">Content, designs and campaigns go live.</span></span></li>
+        <li><b><span class="ar">نقيس ونحسن</span><span class="en">Measure &amp; improve</span></b><span><span class="ar">تقرير أسبوعي وتعديل مستمر.</span><span class="en">Weekly reports, constant tuning.</span></span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="final reveal">
+        <div><h2><span class="ar">جاهز تحول متابعينك إلى عملاء؟</span><span class="en">Ready to turn followers into customers?</span></h2>
+        <p><span class="ar">احكِ لنا عن نشاطك، ونرجع لك باقتراح واضح لأول خطوة.</span><span class="en">Tell us about your business and we'll come back with a clear first step.</span></p></div>
+        <a class="btn dark" href="#/contact"><span class="ar">ابدأ مشروعك مع زين</span><span class="en">Start your project</span><svg class="arw"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== ABOUT ===================== -->
+<div class="view" id="v-about" data-view="about">
+  <section class="phero"><div class="wrap">
+    <p class="eyebrow"><span class="ar">من نحن</span><span class="en">About us</span></p>
+    <h1><span class="ar">بدأنا بالإعلانات، <span class="gt">وكبرنا بالتسويق المتكامل</span></span><span class="en">We started with ads, <span class="gt">and grew into full marketing</span></span></h1>
+    <p class="lead"><span class="ar">أسس أحمد هشام زين في 2020 كوكالة إعلانات ممولة، وتولى بنفسه شراء الإعلانات لكل حساب عميل على ميتا وسناب شات وتيك توك، من الاستراتيجية للتنفيذ والتحسين والتقارير. ومع انضمام خبرة استراتيجية المحتوى وإدارة الحسابات، صارت زين قادرة على تقديم التسويق الرقمي كاملًا تحت سقف واحد.</span><span class="en">Ahmed Hesham founded Zain in 2020 as a paid media agency and personally led media buying on every client account across Meta, Snapchat and TikTok, from strategy to execution, optimization and reporting. With content strategy and account management joining the team, Zain now delivers digital marketing end to end under one roof.</span></p>
+  </div></section>
+
+  <section class="sec" style="padding-top:40px"><div class="wrap">
+    <div class="vm">
+      <div class="reveal"><h3><span class="ar">رؤيتنا</span><span class="en">Our vision</span></h3><p><span class="ar">أن يكون كل ريال يصرفه عميلنا على التسويق مفهومًا: يعرف أين ذهب، وماذا أعاد له.</span><span class="en">That every riyal our clients spend on marketing is understood: where it went, and what it brought back.</span></p></div>
+      <div class="reveal"><h3><span class="ar">رسالتنا</span><span class="en">Our mission</span></h3><p><span class="ar">مساعدة الشركات والمتاجر في السعودية والخليج على النمو عبر خطة واضحة، ومحتوى يتكلم لغة جمهورها، وإعلانات تُدار بالأرقام.</span><span class="en">Helping companies and stores in Saudi Arabia and the GCC grow with a clear plan, content in their audience's language, and ads run by the numbers.</span></p></div>
+    </div>
+  </div></section>
+
+  <section class="sec tint"><div class="wrap">
+    <div class="head reveal"><p class="eyebrow"><span class="ar">فلسفتنا وقيمنا</span><span class="en">Philosophy &amp; values</span></p>
+    <h2 class="h2"><span class="ar">ليه البوست موجود، قبل شكله إيه</span><span class="en">Why a post exists, before how it looks</span></h2></div>
+    <div class="values">
+      <div class="reveal"><h3><span class="ar">الوضوح</span><span class="en">Clarity</span></h3><p><span class="ar">هدف واحد لكل قطعة محتوى ولكل حملة.</span><span class="en">One goal per piece of content and per campaign.</span></p></div>
+      <div class="reveal"><h3><span class="ar">الصدق في الأرقام</span><span class="en">Honest numbers</span></h3><p><span class="ar">نعرض النتائج من مصدرها، ولا نجمع أرقامًا لا تُجمع.</span><span class="en">We show results from the source and never add up what shouldn't be added.</span></p></div>
+      <div class="reveal"><h3><span class="ar">الفهم قبل التنفيذ</span><span class="en">Understand first</span></h3><p><span class="ar">بحث المنافسين والتموضع يسبقان أي تصميم.</span><span class="en">Competitor research and positioning come before any design.</span></p></div>
+      <div class="reveal"><h3><span class="ar">التحسين المستمر</span><span class="en">Keep improving</span></h3><p><span class="ar">كل شهر أحسن من اللي قبله، بناءً على البيانات.</span><span class="en">Every month better than the last, based on data.</span></p></div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="head reveal"><p class="eyebrow"><span class="ar">الفريق</span><span class="en">The team</span></p>
+    <h2 class="h2"><span class="ar">خبرتان تكمل كل واحدة الأخرى</span><span class="en">Two skill sets that complete each other</span></h2></div>
+    <div class="team">
+      <div class="mem reveal"><span class="av">AH</span><h3><span class="ar">أحمد هشام المرسي</span><span class="en">Ahmed Hesham Elmorsy</span></h3><p class="role"><span class="ar">المؤسس · شراء الإعلانات بالأداء</span><span class="en">Founder · Performance media buying</span></p>
+        <p><span class="ar">أكثر من 8 سنوات في شراء الإعلانات للسعودية والخليج، وخبرة عميقة في القطاع الصحي.</span><span class="en">8+ years buying media for Saudi Arabia and the GCC, with deep healthcare experience.</span></p>
+        <ul><li><span class="ar">حملات رسائل وعملاء محتملين على ميتا وسناب شات وتيك توك</span><span class="en">Messaging and lead campaigns on Meta, Snapchat and TikTok</span></li><li><span class="ar">إدارة الميزانيات اليومية وإعادة الاستهداف</span><span class="en">Daily budget control and retargeting</span></li><li><span class="ar">تقارير مباشرة للإدارة العليا</span><span class="en">Reporting directly to senior management</span></li></ul></div>
+      <div class="mem reveal"><span class="av">YH</span><h3><span class="ar">الياسمينة حامد</span><span class="en">Alyasmina Hamed</span></h3><p class="role"><span class="ar">استراتيجية المحتوى وإدارة الحسابات</span><span class="en">Content strategy &amp; account management</span></p>
+        <p><span class="ar">خطط محتوى لـ76 براند في مصر والسعودية والخليج، وإدارة 30–40 حسابًا في نفس الوقت.</span><span class="en">Content plans for 76 brands across Egypt, Saudi Arabia and the GCC, managing 30–40 accounts at once.</span></p>
+        <ul><li><span class="ar">تحليل المنافسين والخطط التسويقية (STP، SWOT)</span><span class="en">Competitor analysis and marketing plans (STP, SWOT)</span></li><li><span class="ar">كتابة المحتوى باللهجة السعودية والخليجية والإنجليزية</span><span class="en">Copy in Saudi/Gulf dialect and English</span></li><li><span class="ar">بريفات التصميم والتقارير الأسبوعية</span><span class="en">Design briefs and weekly reports</span></li></ul></div>
+    </div>
+    <div class="final reveal" style="margin-top:60px">
+      <div><h2><span class="ar">خلّينا نفهم مشروعك</span><span class="en">Let's understand your project</span></h2><p><span class="ar">جلسة تعارف قصيرة تكفي لنحدد من أين نبدأ.</span><span class="en">A short intro call is enough to decide where to start.</span></p></div>
+      <a class="btn dark" href="#/contact"><span class="ar">تواصل معنا</span><span class="en">Contact us</span><svg class="arw"><use href="#arrow"/></svg></a>
+    </div>
+  </div></section>
+</div>
+
+<!-- ===================== SERVICES ===================== -->
+<div class="view" id="v-services" data-view="services">
+  <section class="phero"><div class="wrap">
+    <p class="eyebrow"><span class="ar">خدماتنا</span><span class="en">Services</span></p>
+    <h1><span class="ar">خدمات تسويق <span class="gt">بنتيجة واضحة</span></span><span class="en">Marketing services <span class="gt">with a clear outcome</span></span></h1>
+    <p class="lead"><span class="ar">اختار خدمة واحدة أو خليها باقة متكاملة. في كل خدمة نوضح المشكلة اللي تحلها، والقيمة اللي توصلك، وطريقة التنفيذ.</span><span class="en">Pick one service or combine them. For each one we explain the problem it solves, the value you get, and how we deliver it.</span></p>
+  </div></section>
+  <section class="sec" style="padding-top:40px"><div class="wrap" id="svc-detail"></div></section>
+</div>
+
+<!-- ===================== WORK ===================== -->
+<div class="view" id="v-work" data-view="work">
+  <section class="phero"><div class="wrap">
+    <p class="eyebrow"><span class="ar">سابقة الأعمال</span><span class="en">Our portfolio</span></p>
+    <h1><span class="ar">كيف نفكر، <span class="gt">وماذا حققنا</span></span><span class="en">How we think, <span class="gt">and what it delivered</span></span></h1>
+    <p class="lead"><span class="ar">اضغط على أي مشروع لتشوف الهدف والحل والنتائج. كل رقم من لقطات شاشة حقيقية من مدير إعلانات ميتا وتيك توك ستوديو وMeta Business Suite.</span><span class="en">Open any project to see the goal, the approach and the results. Every figure comes from real screenshots of Meta Ads Manager, TikTok Studio and Meta Business Suite.</span></p>
+  </div></section>
+  <section class="sec" style="padding-top:40px"><div class="wrap">
+    <div class="filters" role="group" aria-label="تصنيف الأعمال">
+      <button type="button" data-f="all" aria-pressed="true"><span class="ar">الكل</span><span class="en">All</span></button>
+      <button type="button" data-f="ads" aria-pressed="false"><span class="ar">إعلانات ممولة</span><span class="en">Paid ads</span></button>
+      <button type="button" data-f="social" aria-pressed="false"><span class="ar">سوشيال ميديا ومحتوى</span><span class="en">Social &amp; content</span></button>
+      <button type="button" data-f="strategy" aria-pressed="false"><span class="ar">استراتيجية</span><span class="en">Strategy</span></button>
+      <button type="button" data-f="health" aria-pressed="false"><span class="ar">القطاع الصحي</span><span class="en">Healthcare</span></button>
+      <button type="button" data-f="apps" aria-pressed="false"><span class="ar">تطبيقات ومنصات</span><span class="en">Apps &amp; platforms</span></button>
+    </div>
+    <div class="works" id="works-all"></div>
+
+    <div class="head reveal" style="margin-top:90px;margin-bottom:0">
+      <p class="eyebrow"><span class="ar">التنفيذ الإبداعي</span><span class="en">Creative execution</span></p>
+      <h2 class="h2"><span class="ar">كل براند بشكله</span><span class="en">Every brand keeps its own look</span></h2>
+    </div>
+    <div class="cstrip">
+      <figure class="reveal"><img src="img/dearday-1.webp" alt="DearDay post design" width="800" height="1000" loading="lazy"><figcaption>DearDay</figcaption></figure>
+      <figure class="reveal"><img src="img/mimi-1.webp" alt="Mimi Mini launch post" width="800" height="1000" loading="lazy"><figcaption>Mimi Mini</figcaption></figure>
+      <figure class="reveal"><img src="img/sakba-2.webp" alt="Sakba tailoring post" width="800" height="1066" loading="lazy"><figcaption>Sakba · سكبة</figcaption></figure>
+      <figure class="reveal"><img src="img/primavera.webp" alt="Primavera feed grid" width="900" height="1125" loading="lazy"><figcaption>Primavera</figcaption></figure>
+      <figure class="reveal"><img src="img/awaja-1.webp" alt="Mohamed Awaja carousel" width="800" height="1000" loading="lazy"><figcaption>Mohamed Awaja</figcaption></figure>
+      <figure class="reveal"><img src="img/deraya-2.webp" alt="Deraya post design" width="900" height="1200" loading="lazy"><figcaption>Deraya · دِراية</figcaption></figure>
+    </div>
+    <p class="cs-note"><span class="ar">النتائج المعروضة حققها أعضاء فريق زين في حسابات أداروها، بعضها خلال عملهم مع وكالات وجهات أخرى. التصاميم من تنفيذ فرق التصميم بناءً على خطط وبريفات الفريق.</span><span class="en">Results shown were delivered by Zain's team members on accounts they managed, some while working with other agencies and organizations. Designs were produced by design teams from the team's plans and briefs.</span></p>
+    <div class="final reveal" style="margin-top:60px">
+      <div><h2><span class="ar">مشروعك ممكن يكون القادم هنا</span><span class="en">Your project could be next</span></h2><p><span class="ar">احكِ لنا هدفك ونقترح الخطة المناسبة.</span><span class="en">Tell us your goal and we'll suggest the right plan.</span></p></div>
+      <a class="btn dark" href="#/contact"><span class="ar">ابدأ مشروعك</span><span class="en">Start your project</span><svg class="arw"><use href="#arrow"/></svg></a>
+    </div>
+  </div></section>
+</div>
+
+<!-- ===================== CONTACT ===================== -->
+<div class="view" id="v-contact" data-view="contact">
+  <section class="phero"><div class="wrap">
+    <p class="eyebrow"><span class="ar">تواصل معنا</span><span class="en">Contact us</span></p>
+    <h1><span class="ar">ابدأ مشروعك <span class="gt">مع زين</span></span><span class="en">Start your project <span class="gt">with Zain</span></span></h1>
+    <p class="lead"><span class="ar">املأ النموذج وبيوصلنا طلبك مباشرة على واتساب، ونرد عليك بأقرب وقت.</span><span class="en">Fill in the form and your request reaches us directly on WhatsApp. We'll get back to you shortly.</span></p>
+  </div></section>
+  <section class="sec" style="padding-top:40px"><div class="wrap ct">
+    <div>
+      <h2 class="h2" style="font-size:30px"><span class="ar">طرق التواصل</span><span class="en">Get in touch</span></h2>
+      <div class="cinfo">
+        <a href="https://wa.me/966553067099" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></i><span><small class="ar">واتساب</small><small class="en">WhatsApp</small><b class="num">+966 55 306 7099</b></span></a>
+        <a href="tel:+966553067099"><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></i><span><small class="ar">اتصال</small><small class="en">Call</small><b class="num">+966 55 306 7099</b></span></a>
+        <div><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small class="ar">نخدم</small><small class="en">We serve</small><b><span class="ar">السعودية ودول الخليج</span><span class="en">Saudi Arabia &amp; the GCC</span></b></span></div>
+      </div>
+    </div>
+    <form class="f" id="form" novalidate>
+      <div class="fld"><label for="f-name"><span class="ar">الاسم</span><span class="en">Name</span> <em>*</em></label><input id="f-name" name="name" autocomplete="name" required><span class="err" aria-live="polite"></span></div>
+      <div class="fld"><label for="f-co"><span class="ar">اسم الشركة أو النشاط</span><span class="en">Company / business</span> <em>*</em></label><input id="f-co" name="company" autocomplete="organization" required><span class="err" aria-live="polite"></span></div>
+      <div class="fld"><label for="f-ph"><span class="ar">رقم الجوال / واتساب</span><span class="en">Phone / WhatsApp</span> <em>*</em></label><input id="f-ph" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required placeholder="+966"><span class="err" aria-live="polite"></span></div>
+      <div class="fld"><label for="f-em"><span class="ar">البريد الإلكتروني</span><span class="en">Email</span></label><input id="f-em" name="email" type="email" autocomplete="email" dir="ltr"><span class="err" aria-live="polite"></span></div>
+      <div class="fld full"><label for="f-sv"><span class="ar">الخدمة المطلوبة</span><span class="en">Service needed</span> <em>*</em></label><select id="f-sv" name="service" required></select><span class="err" aria-live="polite"></span></div>
+      <div class="fld full"><label for="f-msg"><span class="ar">احكِ لنا عن احتياجك التسويقي</span><span class="en">Tell us about your marketing need</span></label><textarea id="f-msg" name="message"></textarea></div>
+      <button class="btn pri" type="submit"><svg><use href="#wa" fill="#fff"/></svg><span class="ar">ابدأ مشروعك مع زين</span><span class="en">Start your project with Zain</span></button>
+      <p class="fine"><span class="ar">بالضغط يفتح واتساب برسالة جاهزة فيها بياناتك، وتقدر تراجعها قبل الإرسال.</span><span class="en">This opens WhatsApp with a ready message containing your details, which you can review before sending.</span></p>
+    </form>
+  </div></section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><span class="flogo"><svg role="img" aria-label="zain"><use href="#zlogo"/></svg></span>
+      <p><span class="ar">زين للتسويق الرقمي المتكامل. إعلانات ممولة، استراتيجية، ومحتوى للشركات والمتاجر في السعودية والخليج.</span><span class="en">Zain integrated digital marketing. Paid ads, strategy and content for companies and stores in Saudi Arabia and the GCC.</span></p></div>
+    <div><h4><span class="ar">الصفحات</span><span class="en">Pages</span></h4><ul>
+      <li><a href="#/"><span class="ar">الرئيسية</span><span class="en">Home</span></a></li><li><a href="#/about"><span class="ar">من نحن</span><span class="en">About</span></a></li><li><a href="#/services"><span class="ar">خدماتنا</span><span class="en">Services</span></a></li><li><a href="#/work"><span class="ar">أعمالنا</span><span class="en">Our work</span></a></li><li><a href="#/contact"><span class="ar">تواصل معنا</span><span class="en">Contact</span></a></li></ul></div>
+    <div><h4><span class="ar">تواصل</span><span class="en">Contact</span></h4><ul>
+      <li><a href="https://wa.me/966553067099" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a></li>
+      <li><a href="tel:+966553067099" class="num">+966 55 306 7099</a></li></ul></div>
+    <div class="copy"><span>© 2026 Zain · زين</span><span class="ar">الأرقام من Meta Ads Manager وTikTok Studio وMeta Business Suite.</span><span class="en">Figures from Meta Ads Manager, TikTok Studio and Meta Business Suite.</span></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/966553067099" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<dialog id="dlg" aria-labelledby="dlg-t"><div class="mdl"><button class="x" type="button" id="dlg-x" aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="dlg-body"></div></div></dialog>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var WA='966553067099';
+function L(ar,en){return '<span class="ar">'+ar+'</span><span class="en">'+en+'</span>';}
+
+/* ---------- services ---------- */
+var IC={
+ ads:'<path d="M3 11v3h3l9 5V6L6 11z"/><path d="M18 9a4 4 0 0 1 0 6"/><path d="M6 14l1.5 5h2.5l-1-4.5"/>',
+ lead:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/>',
+ strat:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 12l7-7M16 4h4v4"/>',
+ social:'<rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r=".8"/>',
+ content:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',
+ report:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'
+};
+var S=[
+ {id:'ads',ic:'ads',t:L('إدارة الإعلانات الممولة','Paid ads management'),d:L('حملات على ميتا وسناب شات وتيك توك، مبنية على تكلفة النتيجة مش على الوصول فقط.','Campaigns on Meta, Snapchat and TikTok, optimized to cost per result, not reach alone.'),tags:['Meta','Snapchat','TikTok'],
+  prob:L('ميزانية بتتصرف على إعلانات بتجيب لايكات ومشاهدات، بدون رسائل أو عملاء، ومن غير ما تعرف أي إعلان شغال.','Budget spent on ads that bring likes and views but no messages or customers, with no idea which ad works.'),
+  val:L('نتيجة واحدة واضحة لكل مجموعة إعلانية وتكلفة مستهدفة لها، وميزانية بتتحرك ناحية الأفضل أداءً.','One clear result per ad set with a target cost, and budget that moves to what performs best.'),
+  how:[L('تحديد النتيجة الأساسية والتكلفة المستهدفة','Define the primary result and target cost'),L('هيكلة الحملة حسب الخدمة أو الجمهور','Structure by service or audience'),L('ميزانيات يومية مضبوطة لمجموعات مستمرة','Controlled daily budgets on always-on ad sets'),L('قراءة تكلفة النتيجة ثم CPM والتكرار','Read cost per result, then CPM and frequency'),L('نقل الإنفاق وتجديد الإعلانات','Shift spend and refresh creative')],
+  proof:L('مثال: 1,215 محادثة بتكلفة 2.14 ريال للمحادثة لمجموعة إعلانية في القطاع الصحي.','Example: 1,215 conversations at SAR 2.14 each for a healthcare ad set.')},
+ {id:'lead',ic:'lead',t:L('حملات الرسائل وجذب العملاء','Messaging & lead generation'),d:L('حملات توصل العميل لواتساب أو نموذج تسجيل، وتغذي فريق المبيعات أو الاستقبال.','Campaigns that bring customers to WhatsApp or a lead form and feed your sales or front desk.'),tags:['WhatsApp','Lead Ads','Retargeting'],
+  prob:L('الناس بتشوف الإعلان بس مش بتتواصل، أو بتتواصل وما فيه متابعة.','People see the ad but don\'t reach out, or they reach out and nobody follows up.'),
+  val:L('محادثات حقيقية بتكلفة معروفة، وإعادة استهداف للجمهور اللي يعرفك بالفعل.','Real conversations at a known cost, plus retargeting of people who already know you.'),
+  how:[L('اختيار هدف الرسائل أو العملاء المحتملين','Choose the messaging or leads objective'),L('رسالة ترحيب وأسئلة تأهيل','Welcome message and qualifying questions'),L('إعادة استهداف المتفاعلين','Retarget engaged audiences'),L('متابعة تكلفة المحادثة يوميًا','Track cost per conversation daily')],
+  proof:L('مثال: مجموعة إعلانية وصلت إلى 1,919 محادثة بتكلفة 3.97 ريال مع 1.19 مليون ظهور.','Example: one ad set reached 1,919 conversations at SAR 3.97 with 1.19M impressions.')},
+ {id:'strat',ic:'strat',t:L('استراتيجية التسويق وبحث السوق','Marketing strategy & research'),d:L('تحليل المنافسين والتموضع والجمهور قبل أي محتوى أو إعلان.','Competitor analysis, positioning and audience work before any content or ad.'),tags:['STP','SWOT','Buyer persona'],
+  prob:L('براند شبه منافسيه، ورسالة مش واضحة، فالعميل مش فاهم ليه يختارك.','A brand that looks like its competitors, with an unclear message, so customers don\'t see why to pick you.'),
+  val:L('تموضع واضح، وجمهور محدد، ومحاور محتوى وتوزيع ميزانية قبل الإطلاق.','Clear positioning, a defined audience, content pillars and a budget split before launch.'),
+  how:[L('تحليل المنافسين على السوشيال والإعلانات','Analyse competitors\' social and ads'),L('STP وتحديد الجمهور','STP and audience definition'),L('خطة تسويقية ومحاور محتوى','Marketing plan and content pillars'),L('توزيع الميزانية على المنصات','Budget split across platforms')],
+  proof:L('مثال: خطة إطلاق ريفاليو في الرياض وجدة بميزانية 4,000 ريال شهريًا موزعة على سناب وإنستجرام وتيك توك.','Example: ReValue\'s Riyadh & Jeddah launch plan with SAR 4,000/month split across Snapchat, Instagram and TikTok.')},
+ {id:'social',ic:'social',t:L('إدارة حسابات السوشيال ميديا','Social media management'),d:L('جدولة ونشر وثبات هوية على إنستجرام وتيك توك وسناب شات وفيسبوك.','Scheduling, publishing and consistent branding on Instagram, TikTok, Snapchat and Facebook.'),tags:['Instagram','TikTok','Snapchat','Facebook'],
+  prob:L('نشر عشوائي، وحسابات من غير هوية، ومن غير متابعة للأداء.','Random posting, accounts with no identity, and no performance tracking.'),
+  val:L('حساب منتظم بهوية ثابتة، ومحتوى يوصل لجمهور جديد كل شهر.','A consistent, on-brand account whose content reaches new people every month.'),
+  how:[L('خطة شهرية معتمدة مسبقًا','A monthly plan approved in advance'),L('جدولة ونشر على كل المنصات','Scheduling and publishing on every platform'),L('هايلايتس وبايو وتنظيم البروفايل','Highlights, bio and profile setup'),L('تقرير أداء أسبوعي','Weekly performance report')],
+  proof:L('مثال: حسابات مواعيدك وصلت إلى 2.29 مليون مشاهدة في أول 3 شهور.','Example: Mawaeidk\'s accounts reached 2.29M views in their first 3 months.')},
+ {id:'content',ic:'content',t:L('خطط المحتوى وكتابة المحتوى','Content plans & copywriting'),d:L('خطة شهرية لكل بوست فيها الهدف والبريف وجملة التصميم والكابشن، بالعربي والإنجليزي.','A monthly plan where each post has a goal, brief, headline and caption, in Arabic and English.'),tags:[L('لهجة سعودية','Saudi dialect'),'Hooks','Reels'],
+  prob:L('محتوى عام ممكن يتنشر لأي براند، وكلام مش بلهجة جمهورك.','Generic content any brand could post, in words that don\'t sound like your audience.'),
+  val:L('كلام يشبه عميلك، وبوستات بتعلّم وتقنع وتبيع حسب مكانه في رحلة الشراء.','Copy that sounds like your customer, and posts that educate, persuade or sell depending on the funnel stage.'),
+  how:[L('محاور محتوى وتوزيع على الفانل','Content pillars and funnel split'),L('خطة شهرية بالهدف والشكل','Monthly calendar with goal and format'),L('كابشنز وهوكس وسكريبتات ريلز','Captions, hooks and reels scripts'),L('محتوى الهايلايتس والبايو','Highlights and bio copy')],
+  proof:L('مثال: خطط شهرية متواصلة لخشب العود باللهجة السعودية.','Example: month-after-month plans for Khashab Al Oud in Saudi dialect.')},
+ {id:'report',ic:'report',t:L('التوجيه الإبداعي والتقارير','Creative direction & reporting'),d:L('بريفات تصميم واضحة تقلل التعديلات، وتقارير أسبوعية تتحول لقرارات.','Clear design briefs that cut revision rounds, and weekly reports that turn into decisions.'),tags:[L('بريفات تصميم','Design briefs'),'Insights','KPIs'],
+  prob:L('جولات تعديل كتير على التصاميم، وتقارير أرقام بدون قرار واضح بعدها.','Endless design revisions, and reports full of numbers with no decision after them.'),
+  val:L('تصاميم توصل للمطلوب أسرع، وقرارات شهرية مبنية على الأرقام.','Designs that land faster, and monthly decisions based on the numbers.'),
+  how:[L('بريف لكل تصميم: التكوين والألوان والخط','A brief per design: layout, colors, type'),L('رفرنسات للمصممين والمونتيرز','References for designers and editors'),L('تقرير: الوصول والتفاعل وأفضل المحتوى','Report: reach, engagement, top posts'),L('تعديل الشكل والتوقيت والرسالة','Adjust format, timing and message')],
+  proof:L('بريفات أوضح قللت جولات التعديل بحوالي 30% في إحدى الوكالات التي عمل بها الفريق.','Clearer briefs cut revision rounds by about 30% at one agency the team worked with.')}
+];
+var hs='',ds='',opts='<option value="">'+''+'</option>';
+S.forEach(function(s,i){
+ hs+='<div class="sv reveal"><span class="ic"><svg viewBox="0 0 24 24">'+IC[s.ic]+'</svg></span><h3>'+s.t+'</h3><p>'+s.d+'</p><div class="tags">'+s.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div><a class="more" href="#/services/'+s.id+'">'+L('تفاصيل الخدمة','Service details')+' <svg class="arw" width="16" height="16"><use href="#arrow"/></svg></a></div>';
+ ds+='<article class="sdet reveal" id="s-'+s.id+'"><div><span class="no">'+(i<9?'0':'')+(i+1)+'</span><h2>'+s.t+'</h2><p class="intro">'+s.d+'</p><p class="proof">'+s.proof+'</p><div class="cta"><a class="btn pri" href="#/contact?s='+s.id+'">'+L('اطلب الخدمة','Request this service')+'<svg class="arw"><use href="#arrow"/></svg></a></div></div>'
+  +'<div class="grid3"><div><h4>'+L('المشكلة','The problem')+'</h4><p>'+s.prob+'</p></div><div><h4>'+L('القيمة لك','Your value')+'</h4><p>'+s.val+'</p></div><div class="full"><h4>'+L('طريقة التنفيذ','How we deliver')+'</h4><ol>'+s.how.map(function(h){return '<li>'+h+'</li>'}).join('')+'</ol></div></div></article>';
+});
+document.getElementById('svc-home').innerHTML=hs;
+document.getElementById('svc-detail').innerHTML=ds;
+
+/* ---------- work ---------- */
+function K(v,ar,en){return '<div><b class="gt">'+v+'</b><span>'+L(ar,en)+'</span></div>';}
+var W=[
+ {id:'obg',f:'ads health',img:'img/obg_b.png',plate:1,kv:'SAR 2.14',kl:L('للمحادثة','per conversation'),
+  cat:L('إعلانات ميتا · قطاع صحي','Meta Ads · Healthcare'),t:L('صحة المرأة: 1,215 محادثة بتكلفة 2.14 ريال','Women\'s health: 1,215 conversations at SAR 2.14'),s:L('مجموعة إعلانية مستمرة لخدمات النساء والولادة في مجمع طبي بمكة.','An always-on ad set for OB-GYN services at a Makkah medical complex.'),
+  meta:[[L('القطاع','Sector'),L('صحي · مكة المكرمة','Healthcare · Makkah')],[L('المنصة','Platform'),'Meta Ads'],[L('الخدمات','Services'),L('شراء إعلانات · رسائل','Media buying · Messaging')]],
+  goal:L('جلب محادثات رسائل لحجز خدمات النساء والولادة بأقل تكلفة ممكنة.','Generate messaging conversations to book OB-GYN services at the lowest possible cost.'),
+  sol:L('مجموعة إعلانية واحدة مستمرة بميزانية يومية 78 ريال، بهدف المحادثات، مع فصل كل خدمة في مجموعة مستقلة لتقييم ميزانيتها بأرقامها.','One always-on ad set on a SAR 78 daily budget, optimized for conversations, with each service line in its own ad set so its budget is judged on its own numbers.'),
+  k:K('1,215','محادثة','conversations')+K('SAR 2.14','تكلفة المحادثة','cost per conversation')+K('229,028','وصول','reach')+K('586,545','ظهور','impressions'),
+  imgs:['img/obg_b.png'],note:L('من Meta Ads Manager، اسم المجموعة مخفي. نُفذت ضمن عمل أحمد هشام في التسويق بالقطاع الصحي.','From Meta Ads Manager, ad set name hidden. Delivered during Ahmed Hesham\'s healthcare marketing role.')},
+ {id:'tt',f:'ads health social',img:'img/tt_account_b.png',plate:1,kv:'3.7M',kl:L('مشاهدة في 7 أيام','views in 7 days'),
+  cat:L('تيك توك · قطاع صحي','TikTok · Healthcare'),t:L('3.7 مليون مشاهدة في أسبوع واحد','3.7M video views in one week'),s:L('حملة فيديو يقودها أطباء متخصصون لبراند صحي.','A specialist-led video campaign for a healthcare brand.'),
+  meta:[[L('القطاع','Sector'),L('صحي','Healthcare')],[L('المنصة','Platform'),'TikTok'],[L('الفترة','Period'),L('7 أيام (12–18 يناير)','7 days (Jan 12–18)')]],
+  goal:L('رفع الوعي بخدمات المجمع وبناء ثقة عبر محتوى تعليمي من الأطباء.','Build awareness and trust through educational content from the doctors.'),
+  sol:L('فيديوهات قصيرة يشرح فيها الأطباء إجراءات شائعة، وفيديوهات تعريف بالمتخصصين، وردود على أسئلة المتابعين.','Short videos where doctors explain common procedures, specialist spotlights, and replies to follower questions.'),
+  k:K('3.7M','مشاهدة فيديو (+322.6%)','video views (+322.6%)')+K('29K','زيارة للبروفايل (+477%)','profile views (+477%)')+K('14K','مشاركة','shares')+K('324K','مشاهدة لفيديو واحد','views on one video'),
+  imgs:['img/tt_account_b.png','img/tt_video_b.png'],note:L('من TikTok Studio، بيانات الحساب مموّهة. التغيير مقارنة بالأيام السبعة السابقة.','From TikTok Studio, account details blurred. Change vs. the previous 7 days.')},
+ {id:'maw',f:'social apps health',img:'img/maw-3.webp',kv:'2.29M',kl:L('مشاهدة في 3 شهور','views in 3 months'),
+  cat:L('سوشيال ميديا · تطبيق صحي','Social media · Health app'),t:L('مواعيدك: تطبيق حجز بإحساس الرعاية','Mawaeidk: a booking app that feels like care'),s:L('تطبيق لحجز المواعيد الطبية في السعودية، من الإطلاق على 3 منصات.','A Saudi medical booking app, launched across 3 platforms.'),
+  meta:[[L('القطاع','Sector'),L('تطبيق صحي · السعودية','Health app · KSA')],[L('المنصات','Platforms'),'Facebook · Instagram · TikTok'],[L('الخدمات','Services'),L('خطة محتوى · هايلايتس · كتابة','Content plan · Highlights · Copy')]],
+  goal:L('تعريف المرضى بالتطبيق ودفعهم للحجز، وجذب مقدمي الخدمة للانضمام.','Introduce patients to the app, push them to book, and attract providers to join.'),
+  sol:L('خطة شهرية فيها سلسلة شرح خطوة بخطوة، وبوستات مزايا بزاوية الشركات، وتيزر للتوسع في سوق جديد، وريل توعوي لشهر التوعية بسرطان الثدي.','A monthly plan with a step-by-step how-to series, B2B benefit posts, a market-expansion teaser, and an awareness reel for Breast Cancer Awareness Month.'),
+  k:K('2.29M','مشاهدة على 3 منصات','views across 3 platforms')+K('6.3K','ضغطة على اللينك','link clicks')+K('954.7K','مشاهدة على تيك توك','TikTok views')+K('143K','وصول على إنستجرام','Instagram reach'),
+  imgs:['img/maw-1.webp','img/maw-2.webp','img/maw-3.webp','img/maw-4.webp'],note:L('من Meta Business Suite وTikTok Studio، أول 3 شهور. نُفذ ضمن عمل الياسمينة حامد مع وكالة تسويق.','From Meta Business Suite and TikTok Studio, first 3 months. Delivered during Alyasmina Hamed\'s work with a marketing agency.')},
+ {id:'der',f:'social apps',img:'img/deraya-3.webp',kv:'57.7K',kl:L('مشاهدة من الصفر','views from zero'),
+  cat:L('سوشيال ميديا · منصة تعليمية','Social media · EdTech'),t:L('دِراية: «أنت مش مجرد مدرّس، أنت علامة تعليمية»','Deraya: "You\'re not just a teacher, you\'re a brand"'),s:L('صفحتان بدأتا من صفر متابع لمنصة تعطي المدرس تطبيقه الخاص.','Two pages built from zero followers for a platform that gives teachers their own app.'),
+  meta:[[L('القطاع','Sector'),L('تعليم','Education')],[L('المنصات','Platforms'),'Facebook · Instagram'],[L('الخدمات','Services'),L('خطة محتوى · سكريبتات · ريل ممول','Content plan · Scripts · Sponsored reel')]],
+  goal:L('إقناع المدرسين بأن يكون لهم تطبيق باسمهم، وجلب تسجيلات.','Convince teachers to get an app under their own name, and drive sign-ups.'),
+  sol:L('خطة من أكتوبر لديسمبر تخاطب المدرس كبراند، وسكريبتات فيديو منها ريل تسجيل المدرسين الذي تحول لإعلان ممول.','An October–December plan addressing teachers as brands, plus video scripts, including a teacher-signup reel that ran as a sponsored ad.'),
+  k:K('57.7K','مشاهدة على فيسبوك','Facebook views')+K('760','متابعة جديدة','new follows')+K('82.3%','من غير المتابعين','from non-followers')+K('13.0K','مشاهدة على إنستجرام','Instagram views'),
+  imgs:['img/deraya-1.webp','img/deraya-3.webp','img/deraya-fb.webp|wide'],note:L('من Meta Business Suite، أول 3 شهور.','From Meta Business Suite, first 3 months.')},
+ {id:'easy',f:'social',img:'img/easy-nov.webp',kv:'1.2K',kl:L('متابعة جديدة','new follows'),
+  cat:L('سوشيال ميديا · خدمات B2B','Social media · B2B services'),t:L('إيزي ليست: شهرين، فيدين','Easy List: two months, two feeds'),s:L('خدمة تساعد البائعين على النمو في أمازون بالسعودية.','A service helping sellers grow on Amazon in Saudi Arabia.'),
+  meta:[[L('القطاع','Sector'),L('تجارة إلكترونية','E-commerce')],[L('المنصة','Platform'),'Facebook · Instagram'],[L('الخدمات','Services'),L('خطط محتوى · كاروسيل','Content plans · Carousels')]],
+  goal:L('جذب بائعي أمازون للصفحة ودفعهم لزيارة الخدمة.','Attract Amazon sellers to the page and send them to the service.'),
+  sol:L('أكتوبر اعتمد على المواسم ومشاكل البائع كالمخزون الضائع واسترداد الأموال، ونوفمبر انتقل لنظام أزرق وأبيض أنظف مع كاروسيل من 7 سلايدز.','October leaned on seasonal moments and seller pain points like lost inventory and refunds; November moved to a cleaner blue-and-white system with a 7-slide carousel.'),
+  k:K('63.3K','مشاهدة','views')+K('1.2K','متابعة جديدة','new follows')+K('694','ضغطة على اللينك','link clicks')+K('23.5K','مشاهد','viewers'),
+  imgs:['img/easy-oct.webp','img/easy-nov.webp'],note:L('من Meta Business Suite، 3 شهور على صفحة فيسبوك.','From Meta Business Suite, 3 months on the Facebook page.')},
+ {id:'rv',f:'strategy apps',img:'img/revalue-2.webp',kv:'SAR 4,000',kl:L('خطة ميزانية شهرية','monthly budget plan'),
+  cat:L('استراتيجية · تطبيق','Strategy · App'),t:L('ريفاليو: الخردة بقيمتها الحقيقية','ReValue: scrap, priced like it\'s worth something'),s:L('خطة إطلاق تطبيق إعادة تدوير في الرياض وجدة.','A launch plan for a recycling app in Riyadh and Jeddah.'),
+  meta:[[L('القطاع','Sector'),L('تطبيق · السعودية','App · KSA')],[L('المنصات','Platforms'),'Snapchat · Instagram · TikTok'],[L('الخدمات','Services'),L('خطة تسويقية · STP · محتوى','Marketing plan · STP · Content')]],
+  goal:L('بناء قاعدة مستخدمين من البيوت مع كسب ثقة المصانع.','Build a household user base while earning factories\' trust.'),
+  sol:L('كل المنافسين استخدموا نفس الأخضر البيئي، فتموضع ريفاليو كمنصة قيمة premium وليس تطبيق تبرعات، بهوية نحاسية وليمونية، و70% محتوى توعوي وتحفيزي، وميزانية 4,000 ريال شهريًا: 40% سناب، 40% إنستجرام، 20% تيك توك.','Every competitor used the same eco-green, so ReValue was positioned as a premium value platform, not a donation app: a copper-and-lime direction, 70% education and incentive content, and SAR 4,000/month split 40% Snapchat, 40% Instagram, 20% TikTok.'),
+  k:K('70%','محتوى توعوي وتحفيزي','education & incentive content')+K('40/40/20','سناب / إنستجرام / تيك توك','Snapchat / Instagram / TikTok')+K('2','مدينة إطلاق','launch cities'),
+  imgs:['img/revalue-1.webp','img/revalue-2.webp'],note:L('سيناريوهات الأداء في الخطة كانت توقعات للتخطيط وليست نتائج، لذلك لا نعرضها.','The plan\'s performance scenarios were forecasts, not results, so they are not shown.')},
+ {id:'kh',f:'social',img:'img/ig-khashab.webp',kv:L('شهريًا','Monthly'),kl:L('خطط متواصلة','ongoing plans'),
+  cat:L('محتوى · عطور وعود','Content · Oud & perfume'),t:L('خشب العود: خطة شهرية باللهجة السعودية','Khashab Al Oud: monthly plans in Saudi dialect'),s:L('براند دهن عود وعطور، خطط شهر وراء شهر مع تحليل منافسين.','An oud and perfume-oil brand, planned month after month with competitor analysis.'),
+  meta:[[L('القطاع','Sector'),L('عطور · السعودية','Fragrance · KSA')],[L('المنصة','Platform'),'Instagram'],[L('الخدمات','Services'),L('خطط محتوى · كابشنز · بريفات','Content plans · Captions · Briefs')]],
+  goal:L('بيع المنتجات وبناء ثقة في الجودة والأصالة.','Sell the products and build trust in quality and authenticity.'),
+  sol:L('كل سطر في الخطة له هدف (بيع، وعي، اهتمام) وجملة تصميم وكابشن يبدأ بهوك، مثل: «٩٠٪ من الناس ما يعرفون يفرّقون بين اللبان الأصلي والمقلد... وأنت؟»','Every row has a goal (selling, awareness, interest), a design headline and a hook-first caption, e.g. "90% of people can\'t tell real frankincense from fake... can you?"'),
+  k:'',imgs:['img/ig-khashab.webp'],note:L('نُفذ ضمن عمل الياسمينة حامد مع وكالة في السوق السعودي.','Delivered during Alyasmina Hamed\'s work with an agency in the Saudi market.')}
+];
+function card(w){
+ return '<button type="button" class="wk reveal" data-id="'+w.id+'" data-f="'+w.f+'"><span class="vis'+(w.plate?' plate':'')+'"><img src="'+w.img+'" alt="" loading="lazy"><span class="kpi"><b>'+w.kv+'</b><small>'+w.kl+'</small></span></span><span class="bd"><span class="cat">'+w.cat+'</span><span class="ttl">'+w.t+'</span><span class="sm">'+w.s+'</span><span class="open">'+L('اقرأ دراسة الحالة','Read the case study')+' <svg class="arw" width="16" height="16"><use href="#arrow"/></svg></span></span></button>';
+}
+document.getElementById('works-all').innerHTML=W.map(card).join('');
+document.getElementById('works-home').innerHTML=['obg','maw','der'].map(function(id){return card(W.filter(function(w){return w.id===id})[0])}).join('');
+
+var dlg=document.getElementById('dlg'),body=document.getElementById('dlg-body');
+function openCase(id){
+ var w=W.filter(function(x){return x.id===id})[0];if(!w)return;
+ body.innerHTML='<p class="cat">'+w.cat+'</p><h2 id="dlg-t">'+w.t+'</h2>'
+  +'<div class="cs-meta">'+w.meta.map(function(m){return '<div><small>'+m[0]+'</small><span>'+m[1]+'</span></div>'}).join('')+'</div>'
+  +'<div class="cs-sec"><h4>'+L('التحدي والهدف','Challenge & goal')+'</h4><p>'+w.goal+'</p></div>'
+  +'<div class="cs-sec"><h4>'+L('الحل والاستراتيجية','Approach')+'</h4><p>'+w.sol+'</p></div>'
+  +(w.k?'<div class="cs-sec"><h4>'+L('النتائج','Results')+'</h4><div class="cs-kpis">'+w.k+'</div></div>':'')
+  +'<div class="cs-imgs">'+w.imgs.map(function(s){var p=s.split('|');return '<img src="'+p[0]+'" alt="" loading="lazy"'+(p[1]?' class="wide"':'')+'>'}).join('')+'</div>'
+  +'<p class="cs-note">'+w.note+'</p>'
+  +'<div class="cs-cta"><a class="btn pri" href="#/contact">'+L('أريد نتائج مشابهة','I want similar results')+'<svg class="arw"><use href="#arrow"/></svg></a></div>';
+ if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+ dlg.querySelector('.mdl').scrollTop=0;dlg.scrollTop=0;
+}
+document.addEventListener('click',function(e){var c=e.target.closest('.wk');if(c)openCase(c.dataset.id);});
+document.getElementById('dlg-x').onclick=function(){dlg.close()};
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+dlg.addEventListener('click',function(e){if(e.target.closest('a[href^="#/"]'))dlg.close()});
+
+document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
+ var f=b.dataset.f;document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+ document.querySelectorAll('#works-all .wk').forEach(function(c){c.classList.toggle('off',f!=='all'&&c.dataset.f.split(' ').indexOf(f)<0)});
+})});
+
+/* ---------- form ---------- */
+var sel=document.getElementById('f-sv');
+function fillSel(){var ar=document.documentElement.lang==='ar',v=sel.value;
+ sel.innerHTML='<option value="">'+(ar?'اختر الخدمة':'Choose a service')+'</option>'+S.map(function(s){var t=document.createElement('div');t.innerHTML=s.t;return '<option value="'+s.id+'">'+t.querySelector(ar?'.ar':'.en').textContent+'</option>'}).join('')+'<option value="full">'+(ar?'باقة تسويق متكاملة':'Full marketing package')+'</option>';sel.value=v;}
+var form=document.getElementById('form');
+form.addEventListener('submit',function(e){
+ e.preventDefault();var ar=document.documentElement.lang==='ar',ok=true,first=null;
+ var M={req:ar?'هذا الحقل مطلوب':'This field is required',ph:ar?'اكتب رقمًا صحيحًا':'Enter a valid number',em:ar?'اكتب بريدًا صحيحًا':'Enter a valid email'};
+ form.querySelectorAll('.fld').forEach(function(f){f.classList.remove('bad');var er=f.querySelector('.err');if(er)er.textContent='';});
+ function bad(el,msg){var f=el.closest('.fld');f.classList.add('bad');f.querySelector('.err').textContent=msg;el.setAttribute('aria-invalid','true');ok=false;if(!first)first=el;}
+ ['f-name','f-co','f-ph','f-sv'].forEach(function(id){var el=document.getElementById(id);el.removeAttribute('aria-invalid');if(!el.value.trim())bad(el,M.req);});
+ var ph=document.getElementById('f-ph');if(ph.value.trim()&&ph.value.replace(/\D/g,'').length<8)bad(ph,M.ph);
+ var em=document.getElementById('f-em');if(em.value.trim()&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim()))bad(em,M.em);
+ if(!ok){first.focus();return;}
+ var lines=[ar?'طلب مشروع جديد من موقع زين':'New project request from the Zain website',
+  (ar?'الاسم: ':'Name: ')+form.name.value.trim(),(ar?'الشركة: ':'Company: ')+form.company.value.trim(),
+  (ar?'الجوال: ':'Phone: ')+ph.value.trim()];
+ if(em.value.trim())lines.push((ar?'البريد: ':'Email: ')+em.value.trim());
+ lines.push((ar?'الخدمة: ':'Service: ')+sel.options[sel.selectedIndex].text);
+ if(form.message.value.trim())lines.push((ar?'التفاصيل: ':'Details: ')+form.message.value.trim());
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+ var old=form.querySelector('.ok');if(old)old.remove();
+ var d=document.createElement('p');d.className='ok';d.setAttribute('role','status');d.textContent=ar?'تم تجهيز رسالتك في واتساب. اضغط إرسال هناك ليوصلنا طلبك.':'Your message is ready in WhatsApp. Press send there to reach us.';form.appendChild(d);
+});
+
+/* ---------- router ---------- */
+var nav=document.getElementById('nav'),burger=document.getElementById('burger');
+burger.onclick=function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+var TT={home:['زين | تسويق رقمي متكامل','Zain | Integrated digital marketing'],about:['من نحن | زين','About | Zain'],services:['خدماتنا | زين','Services | Zain'],work:['أعمالنا | زين','Our work | Zain'],contact:['تواصل معنا | زين','Contact | Zain']};
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12}):null;
+function watch(scope){scope.querySelectorAll('.reveal:not(.in)').forEach(function(el){if(io)io.observe(el);else el.classList.add('in')})}
+var cur='home';
+function route(){
+ var h=location.hash.replace(/^#\/?/,''),parts=h.split('?'),seg=parts[0].split('/'),v=seg[0]||'home';
+ if(!TT[v])v='home';cur=v;
+ document.querySelectorAll('.view').forEach(function(x){x.classList.toggle('on',x.dataset.view===v)});
+ document.querySelectorAll('nav.main a').forEach(function(a){if(a.dataset.r===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ nav.classList.remove('open');burger.setAttribute('aria-expanded','false');
+ setTitle();
+ var view=document.getElementById('v-'+v);watch(view);
+ if(v==='services'&&seg[1]){var t=document.getElementById('s-'+seg[1]);if(t){setTimeout(function(){t.scrollIntoView({block:'start'});window.scrollBy(0,-90)},30);return;}}
+ if(v==='contact'&&parts[1]){var m=parts[1].match(/s=(\w+)/);if(m){sel.value=m[1];}}
+ window.scrollTo(0,0);
+}
+function setTitle(){document.title=TT[cur][document.documentElement.lang==='ar'?0:1];}
+window.addEventListener('hashchange',route);
+
+/* ---------- language ---------- */
+var root=document.documentElement,lb=document.getElementById('lang');
+function setLang(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';lb.setAttribute('aria-label',l==='ar'?'Switch to English':'التبديل إلى العربية');
+ nav.setAttribute('aria-label',l==='ar'?'القائمة الرئيسية':'Main menu');burger.setAttribute('aria-label',l==='ar'?'القائمة':'Menu');
+ document.getElementById('dlg-x').setAttribute('aria-label',l==='ar'?'إغلاق':'Close');
+ fillSel();setTitle();try{localStorage.setItem('zain-lang',l)}catch(e){}}
+lb.onclick=function(){setLang(root.lang==='ar'?'en':'ar')};
+var pick='ar';try{pick=localStorage.getItem('zain-lang')||'ar'}catch(e){}
+setLang(pick==='en'?'en':'ar');
+route();
+})();
+</script>
+</body>
+</html>
